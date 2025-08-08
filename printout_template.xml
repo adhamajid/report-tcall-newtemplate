@@ -1,0 +1,7 @@
+<?xml version="1.0" encoding="utf-8"?>
+<odoo>
+    <template id="template_custom_stock_picking">
+        <t t-call="web.basic_layout">
+            <div class="page">
+
+kalo web.external_layout itu pakai logo
